@@ -1,4 +1,6 @@
 Тема 1. Числовые типы: int, double, num и математические операции Задания для закрепления
+<img width="1920" height="1038" alt="image" src="https://github.com/user-attachments/assets/83f9cbb1-abe5-4335-8343-62499a04c5cd" />
+
 
 {8A0AB3AD-EA43-4347-812D-22CC18FD1840} png
 1 Задание void main() { int ru = 1000; двойной доллар = 81,13;
